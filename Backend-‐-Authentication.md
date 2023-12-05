@@ -50,8 +50,18 @@ If the boolean for currentlySigningUp is true; initiate the sign in function, ot
   
 ### Sign In Function
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/57131b62-1a20-49ad-92a4-0110848a060f)  
+This function initiates a firebase sign in using the text from the email and password inputs collected in the input boxes. If the function returns an error; it will display the error within the error window label. If it returns a specific unverified email error; it will display that in the box.   
+Otherwise, the log in credentials are valid. The program will then check if the saveDetailsSwitch was checked; if so it will store the email and password. Otherwise it will set those variables to null and the user will need to fill out the information at next sign in.  
+Now that the log-in is successful the block will run an if/else; if the cloud variable of the user id is null, then the user is logging in for the first time and a folder will be made with their name. Then it will navigate to the User_Details page for them to fill out some more information. (See Backend - User Details, for more information). Otherwise, the user has an account already and will navigate to the dashboard.   
+  
+### Sign Up Function  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/6f62384a-166b-4f46-a116-1bc21b7d8434)  
+This function will first check if the password input in both botches match; if not it will tell the user they do not within the error window. Otherwise, it will initiate a firebase sign up using the given email and password. Similar to the sign in function, if it catches an error it will display that within the error window.  
+Otherwise, it has all the information it needs and will initiate a sign up and send out a verification email to the user via firebase. It will also ask the user if it wants information stored, similar to sign in.
 
-
+### ThemeLayout, upon initialization or Change.  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/14632594-260e-4872-9188-75475df20e3a)  
+By default the app will initialize as true; indicating the user wishes to use dark mode. It will run a check on every page to see the value of the ThemeLayout boolean and either set the darkmode theme or the lightmode theme accordingly. By simply changing the colors of text, buttons, background, ect. This can be heavily customized as a future developer wishes.
 
 
 
