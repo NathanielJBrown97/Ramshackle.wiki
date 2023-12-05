@@ -1,0 +1,19 @@
+# Project Details Page  
+### When The Page Opens    
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/2ed092ee-e29a-4e23-87c8-581d1d007db4)  
+Two primary if/else checks will happen. First the block will check if the cloud variable for the project's **invoice** is  within their profiles database storage. If these values return null; the page will set the imgInvoice visibility settings to false. Otherwise; something exists and the imgInvoice will pull the cloud variables storing the invoice itself.   
+Next the block will run the second if/else statement and look to see if the project's **details**. If the data returns null; it will set the details text to an empty string. Otherwise, there is data to pull and it will set the label to the text stored in the details storage variable in the database.  
+Finally the program will simply set the Project name and date to the app variables stored via the currentProjectName/Date. (Initialized in the authentication screen)  
+### Upon Button Click for Add Image  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/aa54d24c-30a3-45b6-ac5a-c973a80b974c)  
+This will simply toggle the show invoice group function.  
+### Cancel or Save Button  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/e6ab39d7-1ebb-4f1f-aed6-2bed4f1551b6)  
+Upon pressing the cancel button; the block will toggle the img invoice visibility to false, then hide the invoice group. Save image will simply hide the invoice group.
+
+### Return Button  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/6390b0f2-a343-4a09-af2f-3a1802a158cb)  
+When you click the return button, the block will navigate back to the planning screen.  
+### When Nav Details is Pressed  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/1947bd9a-bcdb-4bed-a48c-addf1a9e17eb)  
+When clicking the nav details button, the block will call the project details drawer menu toggle. Allowing navigation to and from the site.  
