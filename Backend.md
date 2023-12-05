@@ -4,14 +4,14 @@ On this screen the user will be prompted for their email and password to sign in
 First we start by initializing a series of app variables, cloud variables, and stored variables. You can see these below:  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/219b24d7-96ac-480e-a874-66dea0a14cac)  
   
-#### Booleans  
+### Booleans  
 
 **ThemeLayout** - is used to toggle a cloud variable between true and false; indicating whether to load the app in Dark Mode theme or Light Mode theme. This will be stored in the database to 'save' the users preferences and load the appropriate setting each time the user launches the Ramshackle app.  
 
 **currentlySigningUp** - is used to toggle an app variable which switches the sign-in or sign-up button's functionality to the alternative. Nothing is stored in the database from this.  
 
   
-#### Strings  
+### Strings  
 
 **currentProjectNum** - This is a string initialized to null; it is intended to be mutable and used for a dynamic display of a current project. As the user selects a given project; it will set the 'currentXXXXYYYYY' variables accordingly from that folder in the google firebase. This particular variable will identify the number the project is associated with which will help pull the name, details, and date from the correlated project folder in the users profile.  
 
