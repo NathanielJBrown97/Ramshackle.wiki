@@ -13,6 +13,9 @@ Whenever the dark/light theme toggle is flipped, we run an if do else check. If 
   
 ### On Notification Toggle Switch  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/0f21adb3-69ab-4c21-ba2c-cdffc22f1926)  
-Upon the switch being enabled the label text either switches to notifications enabled or notifications disabled. This feature was not fully implemented as it was one of our later, and less important User Stories. The framework for implementation is on the page.
+Upon the switch being enabled the label text either switches to notifications enabled or notifications disabled. This feature was not fully implemented as it was one of our later, and less important User Stories. The framework for implementation is on the page.  
   
+### Theme Change Block  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/e0f98450-31b2-4f9e-85e0-ddad5c045149)  
+Whenever the theme layout Boolean changes; this block checks if the value is true. If so it loads the dark mode settings, otherwise it will load the light mode settings for the app.
 
