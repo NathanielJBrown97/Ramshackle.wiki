@@ -1,4 +1,7 @@
-# Planning Screen Page  
+# Planning Screen Page    
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/e910a8c0-58a4-4d44-aa0b-fd8062281e4c)  
+On the planning screen; the user will have navigated here upon choosing a room to modify. Each of the created new projects (or pulled existing projects) will be loaded to/from the google firebase under a folder for the specified room. The user will be able to plan a new project and establish a 'date' and 'name' of their project they wish to plan. They will then have the option to expand upon this project by selecting 'view' which will navigate them to the 'project details' page in which they can upload an invoice image and write a more in depth description or specifics to the planned repair.  
+
 ### Upon Planning Screen Opening  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/c29b36c7-aff6-47ff-b124-95291e1b87cf)  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/a27c2be3-a020-4873-b442-5f3bb176e1ec)  
