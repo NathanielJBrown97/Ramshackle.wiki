@@ -3,7 +3,8 @@
   
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/f365427a-368c-48b1-bbd9-3eefabf36222)    
 On this screen the user will be prompted for their email and password to sign in to the app, and pull their information from google Firebase. Alternatively, it functions as a sign up page as well if the user presses the button to do so.
-
+  
+## Variables  
 First we start by initializing a series of app variables, cloud variables, and stored variables. You can see these below:  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/219b24d7-96ac-480e-a874-66dea0a14cac)  
   
