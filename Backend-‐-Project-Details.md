@@ -22,3 +22,10 @@ When clicking the nav details button, the block will call the project details dr
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/cd2f29f8-2c1c-4ed0-86c5-5b9d3cf8d0d0)  
 When the user clicks the edit details button; an if statement will check if the detail text has content currently (i.e. if the value is not null). If so it will edit the text in the label to the input boxes text. Then it will set the input details and save details to visible, and toggle the project details and edit buttons to invisible.  
   
+### Save Button Details Press  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/6e26d9eb-3dfe-4a0f-9137-71df60b14d96)  
+Upon the save details button press this block will toggle the project details and save details input / button invisible; and toggle the visibility of the hidden project details text and edit button/labels to visible. Then set the text of the hidden details to the input project details text. Finally the block sets the cloud variable under the current project, and project details to the text within the input project details box inside the google firebase.  
+  
+### Show / Hide Invoice Group functions  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/13a1fbd9-5fee-4dc0-ba95-d55f8f5064c6)  
+Both of these functions check if the group invoice photo is visible or false. If the show invoice function is called and the group invoice photo group is not visible; it will toggle them on an remove the add image button. Similarly if the hide invoice function is called and the invoice photo is currently visible; then it will set the invoice photo to false and toggle the button to visible.  
