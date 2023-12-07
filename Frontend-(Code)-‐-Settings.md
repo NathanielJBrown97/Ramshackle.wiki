@@ -1,4 +1,7 @@
-# Settings Page  
+# Settings Page    
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/62fa1554-0a2b-40ca-a5b2-934d6dc7b711)  
+On the settings screen the user is able to flip two switches which will toggle global variables for the users account. Indicating whether or not they prefer to be in light or dark mode, as well as if they wish to receive notifications for upcoming events. This page can be accessed using the nav menu (by clicking the ram at the top left). The user can navigate to another page via the same menu.  
+
 ### When Settings Page Opens  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/4197ff17-5faa-4ac3-a572-d6f30d72d574)  
 Upon the page opening the app runs a check to determine the value of the ThemeLayout boolean, specifically if it is set to false (i.e. the user prefers light mode) if this is the case it switches the value of the toggle to false (as it naturally defaults to true).  
