@@ -1,4 +1,7 @@
-# Dashboard Page
+# Dashboard Page  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/be00acdb-5df1-46f6-ad9d-43ce70284b96)  
+On the dashboard page the user will be greeted with a welcome message including their name; and then is presented with several buttons. Key rooms we identified as being worth putting outright on the page and then a House General button which can be used for more customized and tailored specifically to the user planned events. Each of these buttons will set variables and navigate to the planning screen. Which will handle the intake or display of data to/from the backend in google firebase.  
+
 ### Variable Initialization  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/53bd5be6-a755-4cfe-a21b-0dc53b952ae3)  
 This page starts by initializing an app variable called screenNav to an empty string. This is updated upon a rooms button press; and determines where the event should be stored in the database. Separating plans for a room by room basis.
