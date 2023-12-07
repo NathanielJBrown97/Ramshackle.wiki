@@ -1,4 +1,7 @@
 # Project Details Page  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/ff688a3a-96e9-41af-96db-c6fdeb44f24a)  
+On the project details page; the user will have already selected a room via the dashboard, and selected an individual project via the planning screen. After selecting to view the project they will be brought to this screen where they can update extensive details on the project; perhaps the company name, a phone number, ect. As well the user can upload an image of their invoice for the service.  
+
 ### When The Page Opens    
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/2ed092ee-e29a-4e23-87c8-581d1d007db4)  
 Two primary if/else checks will happen. First the block will check if the cloud variable for the project's **invoice** is  within their profiles database storage. If these values return null; the page will set the imgInvoice visibility settings to false. Otherwise; something exists and the imgInvoice will pull the cloud variables storing the invoice itself.   
