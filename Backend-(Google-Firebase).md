@@ -1,1 +1,65 @@
-[Template]
+`{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "wxFpbSX0xHUII4g15EB5qI1ezbM2": {
+      "type": "object",
+      "properties": {
+        "Bathroom": {
+          "$ref": "#/definitions/project"
+        },
+        "Dining Room": {
+          "$ref": "#/definitions/project"
+        },
+        "Home": {
+          "$ref": "#/definitions/project"
+        },
+        "Kitchen": {
+          "$ref": "#/definitions/project"
+        },
+        "Living Room": {
+          "$ref": "#/definitions/project"
+        },
+        "Outside": {
+          "$ref": "#/definitions/project"
+        },
+        "name": {
+          "type": "string"
+        },
+        "ThemeLayout": {
+          "type": "boolean"
+        }
+      },
+      "required": ["name", "ThemeLayout"]
+    }
+  },
+  "required": ["wxFpbSX0xHUII4g15EB5qI1ezbM2"],
+  "definitions": {
+    "project": {
+      "type": "object",
+      "properties": {
+        "Project1": {
+          "type": "object",
+          "properties": {
+            "ProjectDate": {
+              "type": "string",
+              "format": "date"
+            },
+            "ProjectDetails": {
+              "type": "string"
+            },
+            "ProjectInvoice": {
+              "type": "string",
+              "format": "uri"
+            },
+            "ProjectName": {
+              "type": "string"
+            }
+          },
+          "required": ["ProjectDate", "ProjectDetails", "ProjectInvoice", "ProjectName"]
+        }
+      }
+    }
+  }
+}
+`
