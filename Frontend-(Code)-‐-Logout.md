@@ -1,4 +1,7 @@
-# Logout Page  
+# Logout Page    
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/1399105a-5c7c-4064-8455-b37fe2761d2f)  
+On the logout page the user will be able to press the logout button to log out. The user navigates to this page from the navigation icon (the Ram in the top left) the user can also navigate out of this page the same way.  
+
 ### Upon Navigation Logout Click  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/693a6ff5-5b56-47e8-ac3c-98497de06b37)  
 When selecting logout via the drawer menu in the ramshackle side-nav bar the program will call logout and initiate the firebase logout.  
