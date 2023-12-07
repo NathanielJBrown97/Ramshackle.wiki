@@ -16,4 +16,9 @@ Upon pressing the cancel button; the block will toggle the img invoice visibilit
 When you click the return button, the block will navigate back to the planning screen.  
 ### When Nav Details is Pressed  
 ![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/1947bd9a-bcdb-4bed-a48c-addf1a9e17eb)  
-When clicking the nav details button, the block will call the project details drawer menu toggle. Allowing navigation to and from the site.  
+When clicking the nav details button, the block will call the project details drawer menu toggle. Allowing navigation to and from the site.    
+  
+### Edit Details Button Press  
+![image](https://github.com/NathanielJBrown97/Ramshackle/assets/123994877/cd2f29f8-2c1c-4ed0-86c5-5b9d3cf8d0d0)  
+When the user clicks the edit details button; an if statement will check if the detail text has content currently (i.e. if the value is not null). If so it will edit the text in the label to the input boxes text. Then it will set the input details and save details to visible, and toggle the project details and edit buttons to invisible.  
+  
