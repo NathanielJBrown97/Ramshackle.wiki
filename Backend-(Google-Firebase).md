@@ -1,5 +1,5 @@
 We used Google Firebase for its authentication services to secure user authentication through email/password, its realtime database to store and sync data in real-time, and its cloud storage to store images.
 
 # Realtime Database
-![image](<img width="1133" alt="RamshackleBackend" src="https://github.com/NathanielJBrown97/Ramshackle/assets/90645016/3462c362-320f-4147-9025-1e4833bab47c">)
+![image]("https://github.com/NathanielJBrown97/Ramshackle/assets/90645016/3462c362-320f-4147-9025-1e4833bab47c")
 The data is organized and structured as a JSON tree that represents each user account and their stored data in hierarchy. Each user account has a unique identifier key which is the root node used to reference stored data of that specific user account. Under the unique identifier key, there are nodes of various rooms and sections of a home where the user data is stored within the specified section. The sub-nodes within each room or section is stored data from the users' detailed projects. Inside each project, there are attributes such as "ProjectDate": the start date of a project, "ProjectDetails": a small description of the repair, "ProjectInvoice": a saved image of the repair invoice, and "ProjectName": the name of the specified repair. 
